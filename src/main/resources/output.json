@@ -1,0 +1,782 @@
+{"results": [
+  {
+    "scc": {"components": [
+      {
+        "nodes": ["E"],
+        "size": 1,
+        "id": 0
+      },
+      {
+        "nodes": ["D"],
+        "size": 1,
+        "id": 1
+      },
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "size": 3,
+        "id": 2
+      }
+    ]},
+    "input_stats": {
+      "vertices": 5,
+      "edges": 5
+    },
+    "shortest_distances": {
+      "source_component": "C2",
+      "dist": {
+        "C0": 6,
+        "C1": 4,
+        "C2": 0
+      }
+    },
+    "topo_order_components": [
+      "C2",
+      "C1",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 5,
+        "dfsEdges": 5
+      },
+      "dag_sp": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 3,
+        "checks": 2,
+        "time_ms": 0,
+        "push": 2
+      },
+      "critical_path": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C2",
+      "length": {
+        "C0": 6,
+        "C1": 4,
+        "C2": 0
+      }
+    },
+    "graph_id": 1,
+    "category": "small"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": ["F"],
+        "size": 1,
+        "id": 0
+      },
+      {
+        "nodes": ["E"],
+        "size": 1,
+        "id": 1
+      },
+      {
+        "nodes": ["D"],
+        "size": 1,
+        "id": 2
+      },
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "size": 3,
+        "id": 3
+      }
+    ]},
+    "input_stats": {
+      "vertices": 6,
+      "edges": 6
+    },
+    "shortest_distances": {
+      "source_component": "C3",
+      "dist": {
+        "C3": 0,
+        "C0": 7,
+        "C1": 5,
+        "C2": 1
+      }
+    },
+    "topo_order_components": [
+      "C3",
+      "C2",
+      "C1",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 6,
+        "dfsEdges": 6
+      },
+      "dag_sp": {
+        "relax": 3,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 4,
+        "checks": 3,
+        "time_ms": 0,
+        "push": 3
+      },
+      "critical_path": {
+        "relax": 3,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C3",
+      "length": {
+        "C3": 0,
+        "C0": 7,
+        "C1": 5,
+        "C2": 1
+      }
+    },
+    "graph_id": 2,
+    "category": "small"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": ["E"],
+        "size": 1,
+        "id": 0
+      },
+      {
+        "nodes": ["D"],
+        "size": 1,
+        "id": 1
+      },
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "size": 3,
+        "id": 2
+      }
+    ]},
+    "input_stats": {
+      "vertices": 5,
+      "edges": 5
+    },
+    "shortest_distances": {
+      "source_component": "C2",
+      "dist": {
+        "C0": 6,
+        "C1": 4,
+        "C2": 0
+      }
+    },
+    "topo_order_components": [
+      "C2",
+      "C1",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 5,
+        "dfsEdges": 5
+      },
+      "dag_sp": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 3,
+        "checks": 2,
+        "time_ms": 0,
+        "push": 2
+      },
+      "critical_path": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C2",
+      "length": {
+        "C0": 6,
+        "C1": 4,
+        "C2": 0
+      }
+    },
+    "graph_id": 3,
+    "category": "small"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "size": 4,
+        "id": 0
+      },
+      {
+        "nodes": ["D"],
+        "size": 1,
+        "id": 1
+      },
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "size": 3,
+        "id": 2
+      },
+      {
+        "nodes": ["J"],
+        "size": 1,
+        "id": 3
+      },
+      {
+        "nodes": ["I"],
+        "size": 1,
+        "id": 4
+      }
+    ]},
+    "input_stats": {
+      "vertices": 10,
+      "edges": 10
+    },
+    "shortest_distances": {
+      "source_component": "C2",
+      "dist": {
+        "C3": 1000000000,
+        "C4": 1000000000,
+        "C0": 5,
+        "C1": 2,
+        "C2": 0
+      }
+    },
+    "topo_order_components": [
+      "C2",
+      "C4",
+      "C1",
+      "C3",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 10,
+        "dfsEdges": 10
+      },
+      "dag_sp": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 5,
+        "checks": 3,
+        "time_ms": 0,
+        "push": 3
+      },
+      "critical_path": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C2",
+      "length": {
+        "C3": 1000000000,
+        "C4": 1000000000,
+        "C0": 5,
+        "C1": 2,
+        "C2": 0
+      }
+    },
+    "graph_id": 4,
+    "category": "medium"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": ["J"],
+        "size": 1,
+        "id": 0
+      },
+      {
+        "nodes": ["I"],
+        "size": 1,
+        "id": 1
+      },
+      {
+        "nodes": ["H"],
+        "size": 1,
+        "id": 2
+      },
+      {
+        "nodes": ["G"],
+        "size": 1,
+        "id": 3
+      },
+      {
+        "nodes": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "size": 4,
+        "id": 4
+      },
+      {
+        "nodes": ["B"],
+        "size": 1,
+        "id": 5
+      },
+      {
+        "nodes": ["A"],
+        "size": 1,
+        "id": 6
+      }
+    ]},
+    "input_stats": {
+      "vertices": 10,
+      "edges": 10
+    },
+    "shortest_distances": {
+      "source_component": "C6",
+      "dist": {
+        "C3": 6,
+        "C4": 5,
+        "C5": 3,
+        "C6": 0,
+        "C0": 13,
+        "C1": 11,
+        "C2": 8
+      }
+    },
+    "topo_order_components": [
+      "C6",
+      "C5",
+      "C4",
+      "C3",
+      "C2",
+      "C1",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 10,
+        "dfsEdges": 10
+      },
+      "dag_sp": {
+        "relax": 6,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 7,
+        "checks": 6,
+        "time_ms": 0,
+        "push": 6
+      },
+      "critical_path": {
+        "relax": 6,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C6",
+      "length": {
+        "C3": 6,
+        "C4": 5,
+        "C5": 3,
+        "C6": 0,
+        "C0": 13,
+        "C1": 11,
+        "C2": 8
+      }
+    },
+    "graph_id": 5,
+    "category": "medium"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": ["I"],
+        "size": 1,
+        "id": 0
+      },
+      {
+        "nodes": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "size": 4,
+        "id": 1
+      },
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "size": 4,
+        "id": 2
+      }
+    ]},
+    "input_stats": {
+      "vertices": 9,
+      "edges": 10
+    },
+    "shortest_distances": {
+      "source_component": "C2",
+      "dist": {
+        "C0": 4,
+        "C1": 3,
+        "C2": 0
+      }
+    },
+    "topo_order_components": [
+      "C2",
+      "C1",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 9,
+        "dfsEdges": 10
+      },
+      "dag_sp": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 3,
+        "checks": 2,
+        "time_ms": 0,
+        "push": 2
+      },
+      "critical_path": {
+        "relax": 2,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C2",
+      "length": {
+        "C0": 4,
+        "C1": 3,
+        "C2": 0
+      }
+    },
+    "graph_id": 6,
+    "category": "medium"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": [
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "size": 11,
+        "id": 0
+      },
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I"
+        ],
+        "size": 9,
+        "id": 1
+      }
+    ]},
+    "input_stats": {
+      "vertices": 20,
+      "edges": 25
+    },
+    "shortest_distances": {
+      "source_component": "C1",
+      "dist": {
+        "C0": 3,
+        "C1": 0
+      }
+    },
+    "topo_order_components": [
+      "C1",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 20,
+        "dfsEdges": 25
+      },
+      "dag_sp": {
+        "relax": 1,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 2,
+        "checks": 1,
+        "time_ms": 0,
+        "push": 1
+      },
+      "critical_path": {
+        "relax": 1,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C1",
+      "length": {
+        "C0": 3,
+        "C1": 0
+      }
+    },
+    "graph_id": 7,
+    "category": "large"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "size": 5,
+        "id": 0
+      },
+      {
+        "nodes": [
+          "F",
+          "G",
+          "H"
+        ],
+        "size": 3,
+        "id": 1
+      },
+      {
+        "nodes": [
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "size": 12,
+        "id": 2
+      }
+    ]},
+    "input_stats": {
+      "vertices": 20,
+      "edges": 20
+    },
+    "shortest_distances": {
+      "source_component": "C0",
+      "dist": {
+        "C0": 0,
+        "C1": 1000000000,
+        "C2": 1000000000
+      }
+    },
+    "topo_order_components": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 20,
+        "dfsEdges": 20
+      },
+      "dag_sp": {
+        "relax": 0,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 3,
+        "checks": 0,
+        "time_ms": 0,
+        "push": 0
+      },
+      "critical_path": {
+        "relax": 0,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C0",
+      "length": {
+        "C0": 0,
+        "C1": 1000000000,
+        "C2": 1000000000
+      }
+    },
+    "graph_id": 8,
+    "category": "large"
+  },
+  {
+    "scc": {"components": [
+      {
+        "nodes": [
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "size": 12,
+        "id": 0
+      },
+      {
+        "nodes": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "size": 4,
+        "id": 1
+      },
+      {
+        "nodes": ["D"],
+        "size": 1,
+        "id": 2
+      },
+      {
+        "nodes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "size": 3,
+        "id": 3
+      }
+    ]},
+    "input_stats": {
+      "vertices": 20,
+      "edges": 24
+    },
+    "shortest_distances": {
+      "source_component": "C3",
+      "dist": {
+        "C3": 0,
+        "C0": 10,
+        "C1": 7,
+        "C2": 3
+      }
+    },
+    "topo_order_components": [
+      "C3",
+      "C2",
+      "C1",
+      "C0"
+    ],
+    "metrics": {
+      "scc": {
+        "time_ms": 0,
+        "dfsVisits": 20,
+        "dfsEdges": 24
+      },
+      "dag_sp": {
+        "relax": 3,
+        "time_ms": 0,
+        "skip": 0
+      },
+      "topo": {
+        "pop": 4,
+        "checks": 3,
+        "time_ms": 0,
+        "push": 3
+      },
+      "critical_path": {
+        "relax": 3,
+        "time_ms": 0,
+        "skip": 0
+      }
+    },
+    "critical_path_length": {
+      "source_component": "C3",
+      "length": {
+        "C3": 0,
+        "C0": 10,
+        "C1": 7,
+        "C2": 3
+      }
+    },
+    "graph_id": 9,
+    "category": "large"
+  }
+]}
